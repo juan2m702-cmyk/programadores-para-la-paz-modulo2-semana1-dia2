@@ -63,4 +63,4 @@ Respuesta: git commit -m "Entrega trabajo"
 
 14. Comando usado para publicar la rama:
 
-Respuesta: git push
+Respuesta: git push origin Juan_Montaño
